@@ -1,0 +1,12 @@
+{
+  "platform": "PC",
+  "region": "Europe",
+  "tier": "Master",
+  "role_queue": "1",
+  "screenshot_delay": 2,
+  "confidence_threshold": 0.6,
+  "map_selection": "Auto",
+  "competitive_number": "1",
+  "auto_capture_interval": 10,
+  "auto_capture_enabled": false
+}
